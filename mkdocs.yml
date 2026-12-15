@@ -49,4 +49,4 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - "Day 1 · 跑通第一个私有化 Agent": notes/notes/deepseek陪我搭建agent第一天.md
+  - "Day 1 · 跑通第一个私有化 Agent": notes/deepseek陪我搭建agent第一天.md
