@@ -1,7 +1,7 @@
 site_name: Agent 学习笔记
 site_description: 从零搭建私有化 Agent 的学习记录
 site_author: RyZhang-dev
-site_url: https://agentnote.bengder.cc/
+site_url: https://agentnotes.bengder.cc/
 
 not_in_nav: |
   /README.md
@@ -49,4 +49,4 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - "Day 1 · 跑通第一个私有化 Agent": notes/deepseek陪我搭建agent第一天.md
+  - "Day 1 · 跑通第一个私有化 Agent": notes/notes/deepseek陪我搭建agent第一天.md
