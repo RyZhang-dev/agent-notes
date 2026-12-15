@@ -1,6 +1,7 @@
 site_name: Agent 学习笔记
 site_description: 从零搭建私有化 Agent 的学习记录
 site_author: RyZhang-dev
+site_url: https://agentnote.bengder.cc/
 
 not_in_nav: |
   /README.md
