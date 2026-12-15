@@ -4,6 +4,8 @@
 
 在线站点：**https://ryzhang-dev.github.io/agent-notes/**
 
+> 站点由 GitHub Actions 自动构建，每次提交后几分钟内更新。
+
 ## 仓库结构
 
 ```
